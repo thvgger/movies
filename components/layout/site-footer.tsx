@@ -1,9 +1,7 @@
 import { ComponentProps } from "react"
 import Link from "next/link"
 import { navigation, siteConfig } from "@/config"
-import { Bug } from "lucide-react"
 
-import { buttonVariants } from "@/components/ui/button"
 import { Icons } from "@/components/icons"
 
 export const SiteFooter: React.FC<ComponentProps<"footer">> = () => {
