@@ -32,6 +32,7 @@ export const siteConfig = {
     vercel: "https://vercel.com",
     tmdb: "https://www.themoviedb.org",
     shadcn: "https://ui.shadcn.com/",
+    github: "https://github.com/thvgger/movies",
   },
   author: {
     name: "thvgger",
